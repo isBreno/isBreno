@@ -3,6 +3,7 @@
 
 - **Cursando** Análise e Desenvolvimento de Sistemas
 - Gamer nato nas horas vagas
+- Português fluente, inglês avançado e aprendendo francês.
 - Atualmente focado em:
 
 ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
